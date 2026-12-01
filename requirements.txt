@@ -1,0 +1,6 @@
+gunicorn
+flask
+numpy
+pandas
+networkx
+matplotlib
